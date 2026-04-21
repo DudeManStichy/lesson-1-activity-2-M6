@@ -1,0 +1,27 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: bisque;
+    font-family: "Baloo Tamma 2", sans-serif;
+}
+
+.m-heading {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.text-white {
+    color: white;
+}
+
+.main-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-image: url("https://github.com/harshacc031-dot/img/blob/main/1.png?raw=true");
+}
